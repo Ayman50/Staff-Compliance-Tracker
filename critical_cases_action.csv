@@ -1,0 +1,62 @@
+﻿staff_id,staff_name,department,role,due_date,days_overdue
+EMP-0002,Sara Youssef,Laboratory,Lab Staff,2026-03-19,52
+EMP-0011,Ali Nasser,Pharmacy,Technician,2025-09-21,231
+EMP-0013,Layla Youssef,Laboratory,Lab Staff,2026-03-28,43
+EMP-0019,Mona El-Sayed,ICU,Nurse,2025-11-14,177
+EMP-0020,Sara Nasser,Laboratory,Lab Staff,2025-11-21,170
+EMP-0022,Ali Nasser,Laboratory,Lab Staff,2026-04-08,32
+EMP-0027,Ahmed Youssef,ER,Admin,2025-11-13,178
+EMP-0028,Layla Hassan,Pharmacy,Pharmacist,2026-02-12,87
+EMP-0035,Mona El-Sayed,Laboratory,Admin,2025-12-20,141
+EMP-0038,Khaled Nasser,ICU,Physician,2026-03-03,68
+EMP-0039,Ali Mohamed,Inpatient Ward,Nurse,2026-03-30,41
+EMP-0047,Mona El-Sayed,Inpatient Ward,Nurse,2025-07-27,287
+EMP-0052,Mona Youssef,ER,Nurse,2026-04-04,36
+EMP-0054,Mona Youssef,Laboratory,Lab Staff,2025-12-20,141
+EMP-0055,Layla Hassan,OR,Technician,2026-01-25,105
+EMP-0056,Layla Nasser,Laboratory,Lab Staff,2025-11-17,174
+EMP-0069,Mona Hassan,Laboratory,Technician,2025-07-14,300
+EMP-0071,Ali Hassan,OR,Physician,2025-09-19,233
+EMP-0075,Sara Nasser,ICU,Nurse,2026-02-10,89
+EMP-0079,Sara El-Sayed,ER,Nurse,2026-03-12,59
+EMP-0080,Khaled Youssef,Pharmacy,Admin,2026-03-18,53
+EMP-0083,Fatma Ibrahim,ER,Admin,2025-10-24,198
+EMP-0084,Fatma Hassan,Laboratory,Admin,2025-12-29,132
+EMP-0087,Omar El-Sayed,Inpatient Ward,Admin,2026-03-06,65
+EMP-0089,Ahmed Youssef,Pharmacy,Pharmacist,2025-09-08,244
+EMP-0098,Omar Ibrahim,Laboratory,Lab Staff,2025-08-23,260
+EMP-0099,Sara Nasser,ER,Physician,2026-03-09,62
+EMP-0101,Ali Nasser,Inpatient Ward,Physician,2026-01-12,118
+EMP-0105,Layla Ibrahim,ICU,Physician,2026-03-04,67
+EMP-0112,Sara Hassan,Pharmacy,Pharmacist,2026-03-01,70
+EMP-0113,Khaled El-Sayed,Inpatient Ward,Admin,2026-03-30,41
+EMP-0116,Fatma Mohamed,OR,Nurse,2026-02-22,77
+EMP-0117,Ali Youssef,Pharmacy,Pharmacist,2026-03-25,46
+EMP-0119,Khaled El-Sayed,Inpatient Ward,Nurse,2026-03-12,59
+EMP-0120,Fatma El-Sayed,OR,Physician,2026-04-03,37
+EMP-0129,Fatma Hassan,ER,Nurse,2026-04-04,36
+EMP-0131,Ali El-Sayed,ER,Nurse,2025-09-19,233
+EMP-0134,Layla Nasser,Laboratory,Lab Staff,2026-03-11,60
+EMP-0136,Fatma Hassan,ER,Nurse,2026-04-02,38
+EMP-0137,Omar Youssef,Laboratory,Technician,2026-03-19,52
+EMP-0142,Ali Youssef,ICU,Physician,2026-03-07,64
+EMP-0145,Omar El-Sayed,ER,Nurse,2025-10-21,201
+EMP-0153,Khaled Mohamed,ER,Physician,2026-03-28,43
+EMP-0155,Sara Nasser,ER,Physician,2026-03-19,52
+EMP-0158,Ahmed Nasser,Laboratory,Lab Staff,2025-08-25,258
+EMP-0159,Sara Youssef,Pharmacy,Pharmacist,2025-08-08,275
+EMP-0160,Fatma Ibrahim,Inpatient Ward,Nurse,2026-03-13,58
+EMP-0165,Ali Hassan,Pharmacy,Pharmacist,2026-03-03,68
+EMP-0167,Ahmed Hassan,ICU,Physician,2025-10-27,195
+EMP-0170,Khaled Ibrahim,OR,Physician,2026-03-21,50
+EMP-0177,Sara Nasser,ER,Nurse,2026-03-18,53
+EMP-0178,Khaled Nasser,ER,Nurse,2026-02-06,93
+EMP-0183,Ali Ibrahim,Laboratory,Lab Staff,2025-08-25,258
+EMP-0185,Layla Nasser,Inpatient Ward,Admin,2025-07-17,297
+EMP-0186,Khaled Mohamed,ICU,Nurse,2025-07-27,287
+EMP-0188,Sara Mohamed,Laboratory,Lab Staff,2026-04-02,38
+EMP-0189,Omar Mohamed,Inpatient Ward,Nurse,2026-01-20,110
+EMP-0194,Ali El-Sayed,Laboratory,Lab Staff,2026-03-10,61
+EMP-0195,Fatma Mohamed,Inpatient Ward,Physician,2025-09-14,238
+EMP-0199,Ali El-Sayed,Pharmacy,Pharmacist,2026-03-22,49
+EMP-0200,Mona El-Sayed,Laboratory,Lab Staff,2025-12-22,139

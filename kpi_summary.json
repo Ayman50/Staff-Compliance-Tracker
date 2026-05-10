@@ -1,0 +1,12 @@
+{
+  "total_staff": 200,
+  "compliant": 70,
+  "due_soon": 44,
+  "overdue": 25,
+  "critical": 61,
+  "avg_days_overdue": 136.2,
+  "compliant_pct": 35.0,
+  "due_soon_pct": 22.0,
+  "overdue_pct": 12.5,
+  "critical_pct": 30.5
+}

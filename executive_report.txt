@@ -1,0 +1,34 @@
+
+STAFF COMPLIANCE EXECUTIVE REPORT | May 2026
+============================================================
+📊 OVERVIEW
+• Total Staff Monitored: 200
+• Fully Compliant: 70 (35.0%)
+• Due Soon (30-day window): 44 (22.0%)
+• Overdue: 25 (12.5%)
+• Critical (>30 days overdue): 61 (30.5%)
+• Avg Overdue Duration: 136.2 days
+
+🔥 PRIORITY INTERVENTIONS
+1. Lowest Compliance: Laboratory (28.2%)
+2. Highest Overdue Category: Training
+3. Critical Cases Requiring 48hr Follow-up: 61
+
+✅ PERFORMANCE HIGHLIGHTS
+• Highest Compliance: Inpatient Ward (43.6%)
+• 70 staff cleared for unrestricted duties
+
+📅 NEXT 30-DAY ACTION PLAN
+• Dispatch reminders to 44 staff in 'Due Soon' status
+• Audit training protocols in Laboratory
+• Initiate license renewal workflow for June expirations
+
+📎 ATTACHMENTS
+• outputs/visuals/compliance_by_department.png
+• outputs/visuals/overdue_by_type.png
+• outputs/visuals/monthly_trend.png
+• outputs/visuals/kpi_dashboard.png
+• outputs/staff_compliance_2026.csv
+• outputs/critical_cases_action.csv (if applicable)
+
+Generated via Staff Compliance Tracker (Python) | Healthcare Quality Analytics

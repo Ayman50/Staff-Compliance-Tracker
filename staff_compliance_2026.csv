@@ -1,0 +1,201 @@
+﻿staff_id,staff_name,department,role,training_status,license_status,vaccination_status,due_date,days_overdue,compliance_status
+EMP-0001,Khaled Youssef,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-12-27,134,Compliant
+EMP-0002,Sara Youssef,Laboratory,Lab Staff,Expired,Valid,Up to Date,2026-03-19,52,Critical
+EMP-0003,Omar Hassan,ICU,Nurse,Completed,Valid,Up to Date,2025-11-13,178,Compliant
+EMP-0004,Layla Ibrahim,ICU,Physician,Expired,Expiring Soon,Up to Date,2026-04-15,25,Overdue
+EMP-0005,Fatma Mohamed,OR,Nurse,Completed,Valid,Up to Date,2025-12-08,153,Compliant
+EMP-0006,Ahmed Mohamed,ER,Nurse,Completed,Expiring Soon,Due Soon,2025-11-15,176,Due Soon
+EMP-0007,Ahmed Nasser,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2026-03-18,53,Compliant
+EMP-0008,Sara Hassan,Pharmacy,Pharmacist,Completed,Valid,Up to Date,2025-11-18,173,Compliant
+EMP-0009,Mona Nasser,ER,Nurse,In Progress,Valid,Overdue,2026-05-23,-13,Overdue
+EMP-0010,Layla Hassan,Pharmacy,Pharmacist,Completed,Valid,Due Soon,2025-08-11,272,Due Soon
+EMP-0011,Ali Nasser,Pharmacy,Technician,Completed,Expired,Up to Date,2025-09-21,231,Critical
+EMP-0012,Fatma Youssef,OR,Nurse,Completed,Valid,Up to Date,2025-08-10,273,Compliant
+EMP-0013,Layla Youssef,Laboratory,Lab Staff,Completed,Valid,Overdue,2026-03-28,43,Critical
+EMP-0014,Khaled Nasser,Laboratory,Technician,In Progress,Valid,Due Soon,2026-05-20,-10,Due Soon
+EMP-0015,Sara Hassan,Laboratory,Technician,In Progress,Valid,Overdue,2026-05-14,-4,Overdue
+EMP-0016,Layla El-Sayed,ER,Nurse,Completed,Valid,Up to Date,2025-07-28,286,Compliant
+EMP-0017,Omar Youssef,Laboratory,Lab Staff,Completed,Valid,Up to Date,2025-08-09,274,Compliant
+EMP-0018,Layla Hassan,ICU,Nurse,Completed,Valid,Due Soon,2025-11-26,165,Due Soon
+EMP-0019,Mona El-Sayed,ICU,Nurse,Completed,Expired,Exempt,2025-11-14,177,Critical
+EMP-0020,Sara Nasser,Laboratory,Lab Staff,Completed,Valid,Overdue,2025-11-21,170,Critical
+EMP-0021,Ahmed Youssef,Laboratory,Lab Staff,Not Started,Valid,Up to Date,2026-05-04,6,Overdue
+EMP-0022,Ali Nasser,Laboratory,Lab Staff,Expired,Valid,Due Soon,2026-04-08,32,Critical
+EMP-0023,Mona El-Sayed,Laboratory,Lab Staff,Completed,Expiring Soon,Up to Date,2026-03-16,55,Due Soon
+EMP-0024,Khaled Ibrahim,ICU,Nurse,Completed,Expiring Soon,Up to Date,2026-01-30,100,Due Soon
+EMP-0025,Ali El-Sayed,Laboratory,Admin,Not Started,Valid,Up to Date,2026-05-09,1,Overdue
+EMP-0026,Omar Hassan,ER,Admin,Completed,Valid,Up to Date,2026-03-22,49,Compliant
+EMP-0027,Ahmed Youssef,ER,Admin,Completed,Valid,Overdue,2025-11-13,178,Critical
+EMP-0028,Layla Hassan,Pharmacy,Pharmacist,Expired,Valid,Up to Date,2026-02-12,87,Critical
+EMP-0029,Ali El-Sayed,Pharmacy,Pharmacist,Completed,Valid,Up to Date,2025-08-19,264,Compliant
+EMP-0030,Omar Ibrahim,ICU,Nurse,Completed,Valid,Due Soon,2026-01-02,128,Due Soon
+EMP-0031,Mona Mohamed,Pharmacy,Pharmacist,Completed,Valid,Exempt,2025-08-09,274,Compliant
+EMP-0032,Fatma El-Sayed,OR,Physician,Completed,Valid,Up to Date,2026-04-05,35,Compliant
+EMP-0033,Ali El-Sayed,ICU,Nurse,Completed,Valid,Up to Date,2025-07-27,287,Compliant
+EMP-0034,Khaled Ibrahim,ER,Physician,Expired,Valid,Up to Date,2026-04-18,22,Overdue
+EMP-0035,Mona El-Sayed,Laboratory,Admin,Completed,Expiring Soon,Overdue,2025-12-20,141,Critical
+EMP-0036,Sara Mohamed,Pharmacy,Technician,Completed,Valid,Due Soon,2026-03-02,69,Due Soon
+EMP-0037,Sara El-Sayed,Pharmacy,Admin,Completed,Valid,Up to Date,2025-07-18,296,Compliant
+EMP-0038,Khaled Nasser,ICU,Physician,Completed,Expired,Up to Date,2026-03-03,68,Critical
+EMP-0039,Ali Mohamed,Inpatient Ward,Nurse,Completed,Valid,Overdue,2026-03-30,41,Critical
+EMP-0040,Layla Mohamed,Laboratory,Lab Staff,Completed,Valid,Due Soon,2026-03-11,60,Due Soon
+EMP-0041,Fatma Ibrahim,OR,Nurse,In Progress,Expiring Soon,Exempt,2026-05-21,-11,Due Soon
+EMP-0042,Fatma Mohamed,Inpatient Ward,Physician,Not Started,Valid,Due Soon,2026-05-04,6,Overdue
+EMP-0043,Ali Ibrahim,ICU,Admin,Completed,Valid,Exempt,2026-04-09,31,Compliant
+EMP-0044,Khaled Youssef,Laboratory,Technician,Completed,Valid,Up to Date,2025-08-18,265,Compliant
+EMP-0045,Ahmed Hassan,ICU,Admin,In Progress,Valid,Overdue,2026-05-17,-7,Overdue
+EMP-0046,Ahmed Ibrahim,ICU,Nurse,Completed,Valid,Due Soon,2026-03-17,54,Due Soon
+EMP-0047,Mona El-Sayed,Inpatient Ward,Nurse,Completed,Expired,Up to Date,2025-07-27,287,Critical
+EMP-0048,Mona Ibrahim,Pharmacy,Pharmacist,Completed,Valid,Up to Date,2025-11-07,184,Compliant
+EMP-0049,Omar Nasser,OR,Physician,Completed,Valid,Due Soon,2026-01-11,119,Due Soon
+EMP-0050,Omar Ibrahim,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-07-16,298,Compliant
+EMP-0051,Khaled Ibrahim,ICU,Nurse,Completed,Valid,Up to Date,2025-12-16,145,Compliant
+EMP-0052,Mona Youssef,ER,Nurse,Expired,Valid,Up to Date,2026-04-04,36,Critical
+EMP-0053,Ali Ibrahim,Laboratory,Lab Staff,Completed,Valid,Up to Date,2026-01-03,127,Compliant
+EMP-0054,Mona Youssef,Laboratory,Lab Staff,Completed,Valid,Overdue,2025-12-20,141,Critical
+EMP-0055,Layla Hassan,OR,Technician,Completed,Expired,Exempt,2026-01-25,105,Critical
+EMP-0056,Layla Nasser,Laboratory,Lab Staff,Completed,Expired,Up to Date,2025-11-17,174,Critical
+EMP-0057,Layla Youssef,Laboratory,Lab Staff,Completed,Valid,Up to Date,2026-02-19,80,Compliant
+EMP-0058,Ali Nasser,ICU,Nurse,Completed,Valid,Up to Date,2026-01-26,104,Compliant
+EMP-0059,Mona Ibrahim,Pharmacy,Pharmacist,Completed,Valid,Up to Date,2025-09-28,224,Compliant
+EMP-0060,Layla Ibrahim,Pharmacy,Pharmacist,In Progress,Valid,Overdue,2026-05-22,-12,Overdue
+EMP-0061,Ahmed Nasser,ICU,Physician,Completed,Valid,Up to Date,2026-01-06,124,Compliant
+EMP-0062,Khaled El-Sayed,ER,Physician,Completed,Expiring Soon,Up to Date,2026-04-07,33,Due Soon
+EMP-0063,Layla El-Sayed,ICU,Nurse,Completed,Valid,Up to Date,2026-03-11,60,Compliant
+EMP-0064,Ali Mohamed,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-11-21,170,Compliant
+EMP-0065,Sara Nasser,Pharmacy,Technician,In Progress,Expiring Soon,Overdue,2026-05-12,-2,Overdue
+EMP-0066,Fatma Ibrahim,ICU,Nurse,Completed,Valid,Up to Date,2025-09-19,233,Compliant
+EMP-0067,Ahmed Mohamed,Inpatient Ward,Nurse,Expired,Valid,Due Soon,2026-04-25,15,Overdue
+EMP-0068,Layla Ibrahim,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2026-01-13,117,Compliant
+EMP-0069,Mona Hassan,Laboratory,Technician,Completed,Expired,Up to Date,2025-07-14,300,Critical
+EMP-0070,Ahmed Hassan,Laboratory,Technician,Completed,Valid,Up to Date,2025-11-18,173,Compliant
+EMP-0071,Ali Hassan,OR,Physician,Completed,Valid,Overdue,2025-09-19,233,Critical
+EMP-0072,Khaled El-Sayed,Pharmacy,Pharmacist,Not Started,Valid,Overdue,2026-05-10,0,Overdue
+EMP-0073,Fatma Nasser,Laboratory,Lab Staff,In Progress,Valid,Up to Date,2026-05-14,-4,Due Soon
+EMP-0074,Layla Ibrahim,Pharmacy,Admin,Completed,Expiring Soon,Up to Date,2025-11-22,169,Due Soon
+EMP-0075,Sara Nasser,ICU,Nurse,Expired,Valid,Due Soon,2026-02-10,89,Critical
+EMP-0076,Khaled El-Sayed,OR,Nurse,In Progress,Valid,Up to Date,2026-05-22,-12,Due Soon
+EMP-0077,Sara Hassan,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-10-08,214,Compliant
+EMP-0078,Fatma Nasser,ER,Nurse,Completed,Valid,Up to Date,2026-03-28,43,Compliant
+EMP-0079,Sara El-Sayed,ER,Nurse,In Progress,Expired,Up to Date,2026-03-12,59,Critical
+EMP-0080,Khaled Youssef,Pharmacy,Admin,Expired,Valid,Up to Date,2026-03-18,53,Critical
+EMP-0081,Sara Youssef,OR,Physician,Completed,Valid,Up to Date,2025-11-08,183,Compliant
+EMP-0082,Khaled Youssef,OR,Technician,In Progress,Valid,Due Soon,2026-05-18,-8,Due Soon
+EMP-0083,Fatma Ibrahim,ER,Admin,Completed,Valid,Overdue,2025-10-24,198,Critical
+EMP-0084,Fatma Hassan,Laboratory,Admin,Completed,Valid,Overdue,2025-12-29,132,Critical
+EMP-0085,Omar Youssef,Inpatient Ward,Admin,Completed,Valid,Up to Date,2025-12-07,154,Compliant
+EMP-0086,Ahmed El-Sayed,Inpatient Ward,Nurse,Expired,Valid,Exempt,2026-04-12,28,Overdue
+EMP-0087,Omar El-Sayed,Inpatient Ward,Admin,Completed,Expiring Soon,Overdue,2026-03-06,65,Critical
+EMP-0088,Sara Ibrahim,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-09-06,246,Compliant
+EMP-0089,Ahmed Youssef,Pharmacy,Pharmacist,Completed,Valid,Overdue,2025-09-08,244,Critical
+EMP-0090,Fatma Hassan,Laboratory,Technician,Completed,Valid,Up to Date,2025-12-04,157,Compliant
+EMP-0091,Sara Mohamed,Laboratory,Lab Staff,Completed,Valid,Due Soon,2025-10-23,199,Due Soon
+EMP-0092,Fatma Ibrahim,ER,Nurse,Completed,Valid,Up to Date,2025-12-18,143,Compliant
+EMP-0093,Sara Youssef,Inpatient Ward,Physician,Completed,Valid,Up to Date,2026-03-29,42,Compliant
+EMP-0094,Fatma Ibrahim,Inpatient Ward,Admin,Completed,Expiring Soon,Due Soon,2025-10-14,208,Due Soon
+EMP-0095,Sara Youssef,ICU,Nurse,Completed,Valid,Due Soon,2025-08-22,261,Due Soon
+EMP-0096,Mona Nasser,ER,Physician,Completed,Expiring Soon,Due Soon,2026-01-16,114,Due Soon
+EMP-0097,Khaled Hassan,ICU,Nurse,Completed,Valid,Up to Date,2025-09-15,237,Compliant
+EMP-0098,Omar Ibrahim,Laboratory,Lab Staff,Completed,Expiring Soon,Overdue,2025-08-23,260,Critical
+EMP-0099,Sara Nasser,ER,Physician,Completed,Expiring Soon,Overdue,2026-03-09,62,Critical
+EMP-0100,Fatma Nasser,ICU,Nurse,Completed,Valid,Due Soon,2025-08-03,280,Due Soon
+EMP-0101,Ali Nasser,Inpatient Ward,Physician,Completed,Valid,Overdue,2026-01-12,118,Critical
+EMP-0102,Khaled Nasser,Pharmacy,Pharmacist,Completed,Valid,Up to Date,2026-01-07,123,Compliant
+EMP-0103,Khaled Ibrahim,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2026-01-12,118,Compliant
+EMP-0104,Layla Hassan,OR,Physician,Completed,Valid,Up to Date,2025-10-09,213,Compliant
+EMP-0105,Layla Ibrahim,ICU,Physician,Expired,Valid,Up to Date,2026-03-04,67,Critical
+EMP-0106,Ali Hassan,ICU,Nurse,Completed,Expiring Soon,Up to Date,2025-11-21,170,Due Soon
+EMP-0107,Ali Nasser,Inpatient Ward,Nurse,In Progress,Valid,Up to Date,2026-05-20,-10,Due Soon
+EMP-0108,Sara El-Sayed,OR,Nurse,In Progress,Expiring Soon,Up to Date,2026-05-14,-4,Due Soon
+EMP-0109,Layla Mohamed,Laboratory,Technician,Completed,Pending Renewal,Up to Date,2025-10-14,208,Compliant
+EMP-0110,Omar Hassan,ICU,Nurse,In Progress,Valid,Overdue,2026-05-20,-10,Overdue
+EMP-0111,Ali Nasser,Pharmacy,Pharmacist,Completed,Valid,Up to Date,2025-10-13,209,Compliant
+EMP-0112,Sara Hassan,Pharmacy,Pharmacist,Expired,Valid,Up to Date,2026-03-01,70,Critical
+EMP-0113,Khaled El-Sayed,Inpatient Ward,Admin,Expired,Expired,Up to Date,2026-03-30,41,Critical
+EMP-0114,Ali El-Sayed,OR,Technician,In Progress,Valid,Up to Date,2026-05-20,-10,Due Soon
+EMP-0115,Ali El-Sayed,Inpatient Ward,Nurse,Completed,Expiring Soon,Due Soon,2025-09-16,236,Due Soon
+EMP-0116,Fatma Mohamed,OR,Nurse,Completed,Valid,Overdue,2026-02-22,77,Critical
+EMP-0117,Ali Youssef,Pharmacy,Pharmacist,Expired,Expiring Soon,Up to Date,2026-03-25,46,Critical
+EMP-0118,Sara El-Sayed,Pharmacy,Pharmacist,Completed,Valid,Up to Date,2026-03-17,54,Compliant
+EMP-0119,Khaled El-Sayed,Inpatient Ward,Nurse,Expired,Valid,Up to Date,2026-03-12,59,Critical
+EMP-0120,Fatma El-Sayed,OR,Physician,Expired,Valid,Due Soon,2026-04-03,37,Critical
+EMP-0121,Sara El-Sayed,Laboratory,Lab Staff,Completed,Valid,Due Soon,2025-12-12,149,Due Soon
+EMP-0122,Ahmed El-Sayed,ER,Nurse,Completed,Valid,Up to Date,2025-08-26,257,Compliant
+EMP-0123,Omar Mohamed,OR,Technician,Expired,Valid,Up to Date,2026-04-26,14,Overdue
+EMP-0124,Khaled Mohamed,Laboratory,Technician,Completed,Valid,Up to Date,2025-09-27,225,Compliant
+EMP-0125,Khaled Ibrahim,Pharmacy,Pharmacist,Completed,Valid,Up to Date,2025-12-22,139,Compliant
+EMP-0126,Omar Youssef,Pharmacy,Pharmacist,Not Started,Valid,Up to Date,2026-05-03,7,Overdue
+EMP-0127,Ahmed El-Sayed,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-11-16,175,Compliant
+EMP-0128,Layla Ibrahim,OR,Physician,Completed,Valid,Up to Date,2026-03-14,57,Compliant
+EMP-0129,Fatma Hassan,ER,Nurse,Completed,Valid,Overdue,2026-04-04,36,Critical
+EMP-0130,Ahmed Nasser,Inpatient Ward,Physician,Completed,Valid,Due Soon,2025-08-12,271,Due Soon
+EMP-0131,Ali El-Sayed,ER,Nurse,Completed,Expired,Overdue,2025-09-19,233,Critical
+EMP-0132,Sara Youssef,Laboratory,Lab Staff,Completed,Expiring Soon,Up to Date,2026-01-22,108,Due Soon
+EMP-0133,Sara Youssef,ER,Nurse,Completed,Expiring Soon,Up to Date,2025-09-22,230,Due Soon
+EMP-0134,Layla Nasser,Laboratory,Lab Staff,Expired,Valid,Up to Date,2026-03-11,60,Critical
+EMP-0135,Khaled El-Sayed,Pharmacy,Pharmacist,In Progress,Valid,Up to Date,2026-05-11,-1,Due Soon
+EMP-0136,Fatma Hassan,ER,Nurse,Expired,Valid,Due Soon,2026-04-02,38,Critical
+EMP-0137,Omar Youssef,Laboratory,Technician,Completed,Expired,Due Soon,2026-03-19,52,Critical
+EMP-0138,Fatma Mohamed,Pharmacy,Pharmacist,In Progress,Valid,Up to Date,2026-05-18,-8,Due Soon
+EMP-0139,Ahmed Mohamed,Inpatient Ward,Physician,Completed,Valid,Due Soon,2026-02-10,89,Due Soon
+EMP-0140,Omar Hassan,ER,Nurse,Completed,Valid,Up to Date,2026-03-23,48,Compliant
+EMP-0141,Ahmed Hassan,OR,Physician,Not Started,Valid,Overdue,2026-05-11,-1,Overdue
+EMP-0142,Ali Youssef,ICU,Physician,Expired,Pending Renewal,Up to Date,2026-03-07,64,Critical
+EMP-0143,Mona Ibrahim,ER,Nurse,Completed,Valid,Up to Date,2025-11-06,185,Compliant
+EMP-0144,Ahmed Ibrahim,OR,Nurse,Completed,Expiring Soon,Up to Date,2025-12-06,155,Due Soon
+EMP-0145,Omar El-Sayed,ER,Nurse,Completed,Expiring Soon,Overdue,2025-10-21,201,Critical
+EMP-0146,Ali Mohamed,Laboratory,Lab Staff,Completed,Pending Renewal,Up to Date,2026-03-11,60,Compliant
+EMP-0147,Sara Nasser,ER,Admin,Not Started,Valid,Due Soon,2026-05-11,-1,Overdue
+EMP-0148,Khaled Hassan,ER,Nurse,Completed,Valid,Up to Date,2026-03-10,61,Compliant
+EMP-0149,Layla Youssef,OR,Physician,Completed,Expiring Soon,Due Soon,2025-10-25,197,Due Soon
+EMP-0150,Khaled Ibrahim,ICU,Nurse,Completed,Expiring Soon,Up to Date,2026-01-21,109,Due Soon
+EMP-0151,Layla Youssef,Inpatient Ward,Nurse,Completed,Valid,Due Soon,2025-08-22,261,Due Soon
+EMP-0152,Fatma Hassan,ER,Nurse,Not Started,Valid,Due Soon,2026-05-01,9,Overdue
+EMP-0153,Khaled Mohamed,ER,Physician,Expired,Valid,Up to Date,2026-03-28,43,Critical
+EMP-0154,Sara Mohamed,Inpatient Ward,Physician,Completed,Valid,Up to Date,2026-02-17,82,Compliant
+EMP-0155,Sara Nasser,ER,Physician,Expired,Valid,Overdue,2026-03-19,52,Critical
+EMP-0156,Sara Youssef,Pharmacy,Pharmacist,Not Started,Valid,Up to Date,2026-05-14,-4,Overdue
+EMP-0157,Ahmed Ibrahim,ER,Nurse,Completed,Valid,Up to Date,2025-09-20,232,Compliant
+EMP-0158,Ahmed Nasser,Laboratory,Lab Staff,Completed,Expired,Up to Date,2025-08-25,258,Critical
+EMP-0159,Sara Youssef,Pharmacy,Pharmacist,Completed,Valid,Overdue,2025-08-08,275,Critical
+EMP-0160,Fatma Ibrahim,Inpatient Ward,Nurse,Completed,Expired,Up to Date,2026-03-13,58,Critical
+EMP-0161,Ahmed Youssef,Pharmacy,Technician,Completed,Valid,Up to Date,2025-11-23,168,Compliant
+EMP-0162,Fatma Nasser,Pharmacy,Pharmacist,Not Started,Expiring Soon,Up to Date,2026-05-15,-5,Overdue
+EMP-0163,Omar Youssef,ICU,Admin,Completed,Valid,Up to Date,2026-03-13,58,Compliant
+EMP-0164,Fatma Nasser,ICU,Nurse,Completed,Expiring Soon,Due Soon,2026-03-27,44,Due Soon
+EMP-0165,Ali Hassan,Pharmacy,Pharmacist,Expired,Expiring Soon,Overdue,2026-03-03,68,Critical
+EMP-0166,Fatma Nasser,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-08-09,274,Compliant
+EMP-0167,Ahmed Hassan,ICU,Physician,Completed,Valid,Overdue,2025-10-27,195,Critical
+EMP-0168,Fatma El-Sayed,Pharmacy,Technician,Completed,Valid,Up to Date,2025-10-06,216,Compliant
+EMP-0169,Layla El-Sayed,Laboratory,Lab Staff,Completed,Valid,Up to Date,2026-01-20,110,Compliant
+EMP-0170,Khaled Ibrahim,OR,Physician,Expired,Valid,Overdue,2026-03-21,50,Critical
+EMP-0171,Ahmed Hassan,OR,Nurse,Completed,Valid,Up to Date,2025-09-22,230,Compliant
+EMP-0172,Khaled Youssef,Pharmacy,Pharmacist,Not Started,Valid,Due Soon,2026-05-03,7,Overdue
+EMP-0173,Fatma Ibrahim,Laboratory,Lab Staff,Completed,Valid,Due Soon,2026-02-24,75,Due Soon
+EMP-0174,Ahmed Mohamed,ER,Nurse,Completed,Valid,Up to Date,2026-02-14,85,Compliant
+EMP-0175,Omar Mohamed,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-09-29,223,Compliant
+EMP-0176,Ahmed Youssef,Inpatient Ward,Physician,Completed,Expiring Soon,Up to Date,2025-08-22,261,Due Soon
+EMP-0177,Sara Nasser,ER,Nurse,Expired,Valid,Up to Date,2026-03-18,53,Critical
+EMP-0178,Khaled Nasser,ER,Nurse,Expired,Expired,Due Soon,2026-02-06,93,Critical
+EMP-0179,Ali Youssef,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-11-26,165,Compliant
+EMP-0180,Ahmed Ibrahim,ICU,Nurse,Completed,Valid,Up to Date,2026-03-14,57,Compliant
+EMP-0181,Khaled El-Sayed,ER,Nurse,In Progress,Valid,Up to Date,2026-05-11,-1,Due Soon
+EMP-0182,Ali Mohamed,OR,Technician,Completed,Valid,Due Soon,2025-08-12,271,Due Soon
+EMP-0183,Ali Ibrahim,Laboratory,Lab Staff,Completed,Expired,Up to Date,2025-08-25,258,Critical
+EMP-0184,Fatma Nasser,Inpatient Ward,Nurse,Not Started,Valid,Up to Date,2026-05-03,7,Overdue
+EMP-0185,Layla Nasser,Inpatient Ward,Admin,Completed,Valid,Overdue,2025-07-17,297,Critical
+EMP-0186,Khaled Mohamed,ICU,Nurse,Completed,Expired,Due Soon,2025-07-27,287,Critical
+EMP-0187,Omar Mohamed,Inpatient Ward,Nurse,Expired,Pending Renewal,Overdue,2026-04-19,21,Overdue
+EMP-0188,Sara Mohamed,Laboratory,Lab Staff,Expired,Valid,Overdue,2026-04-02,38,Critical
+EMP-0189,Omar Mohamed,Inpatient Ward,Nurse,Completed,Expired,Up to Date,2026-01-20,110,Critical
+EMP-0190,Sara Youssef,Inpatient Ward,Nurse,Completed,Valid,Exempt,2026-02-18,81,Compliant
+EMP-0191,Khaled Youssef,Pharmacy,Technician,Not Started,Valid,Due Soon,2026-05-15,-5,Overdue
+EMP-0192,Mona Mohamed,Inpatient Ward,Nurse,Completed,Valid,Up to Date,2025-10-23,199,Compliant
+EMP-0193,Ali Ibrahim,Laboratory,Lab Staff,Completed,Valid,Up to Date,2025-11-06,185,Compliant
+EMP-0194,Ali El-Sayed,Laboratory,Lab Staff,Expired,Valid,Up to Date,2026-03-10,61,Critical
+EMP-0195,Fatma Mohamed,Inpatient Ward,Physician,Completed,Valid,Overdue,2025-09-14,238,Critical
+EMP-0196,Ahmed Hassan,Pharmacy,Technician,Completed,Expiring Soon,Up to Date,2025-07-16,298,Due Soon
+EMP-0197,Mona Youssef,ICU,Physician,Completed,Valid,Up to Date,2026-03-16,55,Compliant
+EMP-0198,Fatma Ibrahim,OR,Technician,Completed,Valid,Up to Date,2026-03-26,45,Compliant
+EMP-0199,Ali El-Sayed,Pharmacy,Pharmacist,Expired,Valid,Up to Date,2026-03-22,49,Critical
+EMP-0200,Mona El-Sayed,Laboratory,Lab Staff,Completed,Valid,Overdue,2025-12-22,139,Critical
